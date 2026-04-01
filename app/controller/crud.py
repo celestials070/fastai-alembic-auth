@@ -17,6 +17,7 @@ router = APIRouter(
 def get_db():
     db = SessionLocal()
     try:
+        a = 10
         yield db
     finally:
         db.close()
